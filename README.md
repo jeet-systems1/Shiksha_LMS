@@ -87,7 +87,7 @@ shiksha/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/shiksha.git
+git clone https://github.com/jeet-systems1/shiksha.git
 cd shiksha
 ```
 
